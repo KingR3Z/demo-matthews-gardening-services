@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "3",
 
   // Services
   services: [
@@ -79,9 +79,9 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "David Hargreaves", rating: 5, text: "Matt was prompt and very hard working, remaining cheerful throughout and clearly enjoying his work. His approach is very professional and whilst efficient in the work he undertook, he also took great care and pride in his workmanship. The …  ", date: "5 years ago" },
+    { name: "Louise Vennells", rating: 5, text: "Matthew did a great job when I felt my garden was out of control. He sorted out some problems like a jasmine growing into a honeysuckle, and he treated the garden with respect. Previous gardeners have done a bit of a hacking job, but …  ", date: "5 years ago" },
+    { name: "Kate W", rating: 5, text: "Excellent service. Matt has been very professional, friendly, always on time and he communicates promptly when arranging work. Various jobs (tree trimming, digging and lifting patio), all done well. Definitely recommend.  ", date: "5 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
